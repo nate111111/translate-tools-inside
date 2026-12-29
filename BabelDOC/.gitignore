@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+.ruff_cache/
+.pytest_cache/
+.cache/
+
+# uv
+uv.lock
+
+# Rust build output
+rust/**/target/
+/rust/target/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Local test outputs & scratch
+.tmp/
+*.pdf
+!examples/ci/test.pdf
